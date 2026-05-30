@@ -6,7 +6,7 @@ A beautifully designed, interactive Japanese learning guide built in pure HTML, 
 
 ## 🌸 Live Demo
 
-> Deploy via GitHub Pages and paste your link here.
+
 
 ---
 
