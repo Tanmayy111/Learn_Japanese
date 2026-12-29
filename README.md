@@ -67,6 +67,7 @@ A beautifully designed, interactive Japanese learning guide built in pure HTML, 
 | WaniKani | Kanji SRS | [wanikani.com](https://wanikani.com) |
 | Jisho.org | Dictionary | [jisho.org](https://jisho.org) |
 | NHK Web Easy | Graded reading | [nhk.or.jp/news/easy](https://www3.nhk.or.jp/news/easy) |
+| JLPT Read | Graded reading & free study tools | [jlptread.com/jlpt-reading](https://jlptread.com/jlpt-reading) |
 | Comprehensible Japanese | YouTube immersion | [YouTube](https://www.youtube.com/@cijapanese) |
 | iTalki | Tutors & conversation | [italki.com](https://italki.com) |
 | Satori Reader | Graded stories | [satorireader.com](https://satorireader.com) |
